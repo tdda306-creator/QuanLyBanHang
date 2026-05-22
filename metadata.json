@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Cửa Hàng",
+  "description": "Ứng dụng quản lý cửa hàng, nhập liệu, chế biến, bán hàng và thống kê chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
